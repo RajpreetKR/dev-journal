@@ -1,0 +1,58 @@
+:root {
+    --text-color: rgb(220, 232, 243);
+}
+
+body {
+    margin: 0;
+    font-family: monospace;
+    color: var(--text-color);
+    background-color: rgb(34, 34, 37);
+}
+
+.navbar {
+    overflow: hidden;
+    margin-left: 62px;
+    margin-top: 15px;
+    display: block;
+    justify-content: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: rgb(9, 96, 196);
+    font-size: 22px;
+    font-weight: bolder;
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.navbar a:hover {
+    color: rgb(74, 151, 238);
+    transition-duration: 0.5s;
+}
+
+h1 {
+    display: block;
+    margin: 35px 75px 25px 75px;
+    font-size: 3rem;
+    color: var(--text-color);
+}
+
+p {
+    display: block;
+    margin: 25px 75px 50px 75px;
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+
+footer {
+    position: absolute;
+    bottom: 5px;
+    margin: 0;
+}
+
+footer p {
+    margin: 5px;
+    bottom: 5px;
+}

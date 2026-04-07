@@ -1,1 +1,2 @@
-# dev-journal
+# Dev Journal
+This is my first project and it will be a long-term one. I will be using this to document my growth and knowledge in regards to programming and various programming language. I will be starting small with C++ and JavaScript.
