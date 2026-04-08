@@ -11,7 +11,7 @@ body {
 
 .navbar {
     overflow: hidden;
-    margin-left: 62px;
+    margin-left: 61px;
     margin-top: 15px;
     display: block;
     justify-content: center;
@@ -33,26 +33,53 @@ body {
 
 h1 {
     display: block;
-    margin: 35px 75px 25px 75px;
+    margin: 25px 75px 25px 75px;
     font-size: 3rem;
+    color: var(--text-color);
+}
+
+h2 {
+    display: block;
+    margin: 25px 75px 25px 75px;
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+h3 {
+    display: block;
+    margin: 25px 75px 25px 75px;
+    font-size: 1.5rem;
     color: var(--text-color);
 }
 
 p {
     display: block;
-    margin: 25px 75px 50px 75px;
+    margin: 20px 75px 20px 75px;
     font-size: 1rem;
     color: var(--text-color);
 }
 
-
-footer {
-    position: absolute;
-    bottom: 5px;
-    margin: 0;
+#htmlCssJs {
+    display: block;
+    margin: auto;
+    width: 35%;
 }
 
-footer p {
-    margin: 5px;
-    bottom: 5px;
+button {
+    background-color: rgb(6, 65, 133);
+    color: var(--text-color);
+    font-family: monospace;
+    font-weight: bolder;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    margin-left: 72px;
+    padding: 15px;
+}
+
+button:hover {
+    background-color: rgb(9, 96, 196);
+    color: black;
+    transition: 0.5s;
+    cursor: pointer;
 }
