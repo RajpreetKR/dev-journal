@@ -34,18 +34,25 @@ body {
 h1 {
     display: block;
     margin: 25px 75px 25px 75px;
-    font-size: 3rem;
+    font-size: 5rem;
     color: var(--text-color);
 }
 
 h2 {
     display: block;
     margin: 25px 75px 25px 75px;
-    font-size: 2rem;
+    font-size: 3rem;
     color: var(--text-color);
 }
 
 h3 {
+    display: block;
+    margin: 25px 75px 25px 75px;
+    font-size: 2rem;
+    color: var(--text-color);
+}
+
+h4 {
     display: block;
     margin: 25px 75px 25px 75px;
     font-size: 1.5rem;
@@ -55,14 +62,14 @@ h3 {
 p {
     display: block;
     margin: 20px 75px 20px 75px;
-    font-size: 1rem;
+    font-size: 1.2rem;
     color: var(--text-color);
 }
 
 #htmlCssJs {
     display: block;
     margin: auto;
-    width: 35%;
+    width: 400px;
 }
 
 button {
